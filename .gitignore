@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environment
+venv/
+.venv/
+
+# Environment variables
+.env
+
+# VS Code
+.vscode/
+
+# Model files / large files
+*.bin
+*.pt
+*.model
+vectorDB/
+all-MiniLM-L6-v2/
+
+# Zip files
+*.zip
+
+# OS files
+.DS_Store
+Thumbs.db
